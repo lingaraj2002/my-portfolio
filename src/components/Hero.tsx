@@ -10,6 +10,7 @@ import { FaSquareXTwitter as XIcon } from "react-icons/fa6";
 import { IoTerminalOutline as TerminalIcon } from "react-icons/io5";
 
 const roles = [
+  "Founder of Leetrix studios",
   "Full Stack Developer",
   "Game Developer",
   "Frontend Developer",
@@ -80,7 +81,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="text-neutral-400 max-w-xl text-sm md:text-base mb-10 leading-relaxed font-sans"
+            className="text-neutral-400 max-w-xl text-sm md:text-base mb-4 leading-relaxed font-sans"
           >
             I build modern web applications, interactive games, and intuitive
             user experiences. Passionate about creating fast, scalable, and
@@ -98,6 +99,16 @@ export default function Hero() {
               className="group h-12 px-6 bg-white text-black text-xs font-semibold uppercase tracking-widest rounded-none flex items-center gap-2 hover:bg-neutral-200 transition-colors"
             >
               View Projects
+              <ArrowUpRight
+                size={14}
+                className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              />
+            </a>
+            <a
+              href="#projects"
+              className="group h-12 px-6 bg-white text-black text-xs font-semibold uppercase tracking-widest rounded-none flex items-center gap-2 hover:bg-neutral-200 transition-colors"
+            >
+              View Studio
               <ArrowUpRight
                 size={14}
                 className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
