@@ -9,18 +9,36 @@ const config: Config = {
   darkMode: "class",
   theme: {
     extend: {
-      fontFamily: {
-        sans: ["var(--font-inter)", "sans-serif"],
-        display: ["var(--font-space-grotesk)", "sans-serif"],
-      },
+      // <----- OS CODE ----->
       colors: {
-        dark: {
-          DEFAULT: "#000000",
-          elevation: "#0A0A0A",
-          surface: "#171717",
-          card: "#121212",
+        px: {
+          night: "#1b1030",
+          plum: "#2d1b4e",
+          plum2: "#3d2668",
+          cream: "#fff4d6",
+          coral: "#ff6b6b",
+          gold: "#ffd166",
+          mint: "#06d6a0",
+          cyan: "#4cc9f0",
         },
       },
+      fontFamily: {
+        pixel: ["var(--font-pixel)", "monospace"],
+        body: ["var(--font-body)", "monospace"],
+      },
+      // <----- GAME CODE ----->
+      // fontFamily: {
+      //   sans: ["var(--font-inter)", "sans-serif"],
+      //   display: ["var(--font-space-grotesk)", "sans-serif"],
+      // },
+      // colors: {
+      //   dark: {
+      //     DEFAULT: "#000000",
+      //     elevation: "#0A0A0A",
+      //     surface: "#171717",
+      //     card: "#121212",
+      //   },
+      // },
       animation: {
         "grid-fade": "gridFade 8s ease-in-out infinite alternate",
       },

@@ -1,40 +1,31 @@
 @import "tailwindcss";
 
-@layer base {
-  :root {
-    --font-inter: "Inter", sans-serif;
-    --font-space-grotesk: "Space Grotesk", sans-serif;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    background-color: #000000;
-    color: #ffffff;
-    overflow-x: hidden;
-  }
-
-  body {
-    font-family: var(--font-inter);
-    -webkit-font-smoothing: antialiased;
-  }
-
-  /* Custom minimal scrollbar */
-  ::-webkit-scrollbar {
-    width: 6px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #000000;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #262626;
-    border-radius: 3px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #404040;
-  }
+body {
+  margin: 0;
 }
 
-.text-stroke {
-  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
-  color: transparent;
+/* ---- OS CODE ---- */
+@layer components {
+  .pixel-border {
+    box-shadow:
+      0 -4px 0 var(--c, #4cc9f0),
+      0 4px 0 var(--c, #4cc9f0),
+      -4px 0 0 var(--c, #4cc9f0),
+      4px 0 0 var(--c, #4cc9f0);
+  }
+  .phone {
+    image-rendering: pixelated;
+    box-shadow:
+      0 -6px 0 #5b3d99,
+      0 6px 0 #5b3d99,
+      -6px 0 0 #5b3d99,
+      6px 0 0 #5b3d99,
+      0 0 0 12px #0c0716,
+      0 0 0 18px #3d2668;
+  }
+  @media (max-width: 520px) {
+    .phone {
+      box-shadow: none;
+    }
+  }
 }

@@ -1,33 +1,19 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-});
-
 export const metadata: Metadata = {
-  title: "Lingaraj | Full Stack & Game Developer",
-  description:
-    "Senior Full Stack & Game Developer creating high-end interactive digital experiences.",
-  robots: "index, follow",
+  title: "Canvas",
+  description: "",
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
-    <html
-      lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} dark`}
-    >
-      <body className="bg-black text-white antialiased selection:bg-white selection:text-black">
-        {children}
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }

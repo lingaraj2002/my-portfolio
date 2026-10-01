@@ -1,0 +1,189 @@
+{
+  "profile": {
+    "name": "Alex Rivera",
+    "role": "Frontend Developer",
+    "tagline": "I build tiny, fast, friendly web things.",
+    "bio": "Self-taught developer who loves clean UI, retro games and shipping small projects that people actually use.",
+    "facts": [
+      "3 years of experience",
+      "Open for freelance work",
+      "Coffee powered, pixel approved"
+    ],
+    "lockNotice": {
+      "title": "NEW MESSAGE",
+      "text": "Hi! Swipe up to explore my portfolio."
+    }
+  },
+  "apps": [
+    {
+      "id": "about",
+      "label": "About",
+      "type": "about",
+      "color": "#ff6b6b",
+      "icon": [
+        "..####..",
+        ".######.",
+        ".######.",
+        "..####..",
+        "...##...",
+        ".######.",
+        "########",
+        "########"
+      ]
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "type": "skills",
+      "color": "#06d6a0",
+      "icon": [
+        "....###.",
+        "...###..",
+        "..###...",
+        ".######.",
+        "..####..",
+        "...###..",
+        "..##....",
+        ".#......"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "type": "projects",
+      "color": "#ffd166",
+      "icon": [
+        "###.....",
+        "########",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "########"
+      ]
+    },
+    {
+      "id": "journey",
+      "label": "Journey",
+      "type": "timeline",
+      "color": "#4cc9f0",
+      "icon": [
+        "#######.",
+        "#######.",
+        "#######.",
+        "#######.",
+        "#.......",
+        "#.......",
+        "#.......",
+        "#......."
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "type": "contact",
+      "color": "#c77dff",
+      "icon": [
+        "########",
+        "##....##",
+        "#.#..#.#",
+        "#..##..#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "########"
+      ]
+    },
+    {
+      "id": "lock",
+      "label": "Lock",
+      "type": "lock",
+      "color": "#8d99ae",
+      "icon": [
+        "..####..",
+        ".#....#.",
+        ".#....#.",
+        "########",
+        "########",
+        "###..###",
+        "########",
+        "########"
+      ]
+    }
+  ],
+  "skills": [
+    { "name": "HTML & CSS", "level": 9 },
+    { "name": "TypeScript", "level": 8 },
+    { "name": "React & Next.js", "level": 8 },
+    { "name": "Tailwind CSS", "level": 9 },
+    { "name": "Framer Motion", "level": 7 },
+    { "name": "Node.js", "level": 6 }
+  ],
+  "projects": [
+    {
+      "title": "Pixel Todo",
+      "description": "A retro task manager with sound effects and streak rewards.",
+      "tags": ["Next.js", "Tailwind", "PWA"],
+      "links": [
+        { "label": "Live", "url": "https://example.com" },
+        { "label": "Code", "url": "https://github.com" }
+      ]
+    },
+    {
+      "title": "Weather Quest",
+      "description": "Forecast app that turns the weather into a tiny RPG scene.",
+      "tags": ["API", "Canvas"],
+      "links": [{ "label": "Live", "url": "https://example.com" }]
+    },
+    {
+      "title": "Dev Blog",
+      "description": "Static blog with markdown posts and dark mode.",
+      "tags": ["MDX", "TypeScript"],
+      "links": [{ "label": "Code", "url": "https://github.com" }]
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2024 - Now",
+      "title": "Frontend Developer",
+      "place": "Pixel Studio",
+      "text": "Building design systems and fast landing pages."
+    },
+    {
+      "period": "2023",
+      "title": "Freelance Developer",
+      "place": "Self-employed",
+      "text": "Delivered 10+ small business websites."
+    },
+    {
+      "period": "2022",
+      "title": "B.Sc. Computer Science",
+      "place": "Your University",
+      "text": "Graduated and started building in public."
+    }
+  ],
+  "contact": [
+    {
+      "label": "Email",
+      "value": "hello@example.com",
+      "url": "mailto:hello@example.com",
+      "color": "#ff6b6b",
+      "icon": "mail"
+    },
+    {
+      "label": "GitHub",
+      "value": "github.com/yourname",
+      "url": "https://github.com",
+      "color": "#06d6a0",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/yourname",
+      "url": "https://linkedin.com",
+      "color": "#4cc9f0",
+      "icon": "linkedin"
+    }
+  ]
+}
