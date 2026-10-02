@@ -3,11 +3,17 @@ import type { CSSProperties, ReactNode } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaUpwork } from "react-icons/fa6";
 import { PixelAvatar } from "./Pixel";
 import { portfolio } from "./data";
 import type { AppDef } from "./types";
 
-const icons = { mail: FaEnvelope, github: FaGithub, linkedin: FaLinkedin };
+const icons = {
+  mail: FaEnvelope,
+  github: FaGithub,
+  linkedin: FaLinkedin,
+  upwork: FaUpwork,
+};
 
 function Card({
   color,

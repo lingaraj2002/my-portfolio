@@ -12,7 +12,7 @@ import type { AppDef } from "./types";
 export default function PixelOS() {
   const [locked, setLocked] = useState(true);
   const [active, setActive] = useState<AppDef | null>(null);
-  const { time } = useClock();
+  const { hh, mm } = useClock();
 
   const open = (a: AppDef) =>
     a.type === "lock" ? (setActive(null), setLocked(true)) : setActive(a);
@@ -33,7 +33,9 @@ export default function PixelOS() {
       {/* Same 9:19 phone on every desktop size; full-bleed on small phones. Space around it stays blank. */}
       <div className="phone relative aspect-[9/19] h-[calc(100dvh-2rem)] max-w-[100vw] overflow-hidden bg-px-night [container-type:inline-size] max-[520px]:aspect-auto max-[520px]:h-dvh max-[520px]:w-screen">
         <div className="pointer-events-none absolute inset-x-0 top-0 z-[9] flex items-center justify-between px-[6cqw] py-[3.2cqw] font-pixel text-[3cqw] [text-shadow:2px_2px_0_rgba(0,0,0,.45)]">
-          <span>{time}</span>
+          <span>
+            {hh}:{mm}
+          </span>
           <span className="flex items-center gap-[2cqw]">
             <Signal size={14} strokeWidth={3} />
             <BatteryFull size={16} strokeWidth={3} />

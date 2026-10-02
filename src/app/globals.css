@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-pixel: var(--font-pixel), monospace;
+  --font-body: var(--font-body), monospace;
+
+  --color-px-night: #1b1030;
+  --color-px-plum: #2d1b4e;
+  --color-px-plum2: #3d2668;
+  --color-px-cream: #fff4d6;
+  --color-px-coral: #ff6b6b;
+  --color-px-gold: #ffd166;
+  --color-px-mint: #06d6a0;
+  --color-px-cyan: #4cc9f0;
+}
+
 body {
   margin: 0;
 }
@@ -16,16 +30,138 @@ body {
   .phone {
     image-rendering: pixelated;
     box-shadow:
-      0 -6px 0 #5b3d99,
-      0 6px 0 #5b3d99,
-      -6px 0 0 #5b3d99,
-      6px 0 0 #5b3d99,
-      0 0 0 12px #0c0716,
-      0 0 0 18px #3d2668;
+      0 -6px 0 #0c0716,
+      0 6px 0 #0c0716,
+      -6px 0 0 #0c0716,
+      6px 0 0 #0c0716,
+      0 0 0 12px #3d2668;
   }
   @media (max-width: 520px) {
     .phone {
       box-shadow: none;
     }
   }
+}
+
+/* Paste into app/globals.css (or import it). All animations are stepped, never smooth. */
+
+@keyframes px-twinkle {
+  0%,
+  60% {
+    opacity: 1;
+  }
+  60.1%,
+  100% {
+    opacity: 0;
+  }
+}
+.px-twinkle {
+  animation: px-twinkle 2s steps(1) infinite;
+}
+
+@keyframes px-win {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  70.1%,
+  100% {
+    opacity: 0;
+  }
+}
+.px-win {
+  animation: px-win 4s steps(1) infinite;
+}
+
+@keyframes px-colon {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.1%,
+  100% {
+    opacity: 0;
+  }
+}
+.px-colon {
+  animation: px-colon 1s steps(1) infinite;
+}
+
+@keyframes px-blink {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  70.1%,
+  100% {
+    opacity: 0.25;
+  }
+}
+.px-blink {
+  animation: px-blink 1.4s steps(1) infinite;
+}
+
+@keyframes px-bob {
+  0%,
+  50% {
+    transform: translateY(0);
+  }
+  50.1%,
+  100% {
+    transform: translateY(-6px);
+  }
+}
+.px-bob {
+  display: inline-block;
+  animation: px-bob 0.9s steps(1) infinite;
+}
+
+@keyframes px-sunrise {
+  from {
+    transform: translateY(6px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.px-sunrise {
+  animation: px-sunrise 5s steps(12) both;
+}
+
+/* Single 1-cell border with notched corners (no double line) */
+.px-card {
+  --b: 0.9cqw;
+  --c: #fff4d6;
+  background: #1b1030;
+  box-shadow:
+    0 calc(var(--b) * -1) 0 0 var(--c),
+    0 var(--b) 0 0 var(--c),
+    calc(var(--b) * -1) 0 0 0 var(--c),
+    var(--b) 0 0 0 var(--c);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .px-twinkle,
+  .px-win,
+  .px-colon,
+  .px-blink,
+  .px-bob,
+  .px-sunrise {
+    animation: none;
+  }
+}
+
+/* Add to app/globals.css, below the .px-card rule.
+   Colour comes from --c (set by a Tailwind utility like [--c:#ffd166]); default cream.
+   Don't give --c a default on the class itself, or utilities can't override it. */
+.px-btn {
+  --b: 0.7cqw;
+  box-shadow:
+    0 calc(var(--b) * -1) 0 0 var(--c, #fff4d6),
+    0 var(--b) 0 0 var(--c, #fff4d6),
+    calc(var(--b) * -1) 0 0 0 var(--c, #fff4d6),
+    var(--b) 0 0 0 var(--c, #fff4d6);
+}
+.px-btn:active {
+  transform: translateY(2px);
 }

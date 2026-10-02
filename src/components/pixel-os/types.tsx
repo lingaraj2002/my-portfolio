@@ -37,6 +37,6 @@ export interface Portfolio {
     value: string;
     url: string;
     color: string;
-    icon: "mail" | "github" | "linkedin";
+    icon: "mail" | "github" | "linkedin" | "upwork";
   }[];
 }
