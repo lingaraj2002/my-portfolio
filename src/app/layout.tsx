@@ -4,6 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Lingaraj Padalingam | Portfolio",
   description: "Creative Developer | Portfolio",
+  icons: { icon: "/icon.svg" },
 };
 
 export default function RootLayout({

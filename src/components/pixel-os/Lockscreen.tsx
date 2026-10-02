@@ -72,7 +72,7 @@ export default function LockScreen({ onUnlock }: { onUnlock: () => void }) {
       onDragEnd={(_, i) => {
         if (i.offset.y < -120 || i.velocity.y < -500) onUnlock();
       }}
-      onTap={onUnlock}
+      // onTap={onUnlock}
     >
       <Wallpaper />
 
@@ -110,15 +110,15 @@ export default function LockScreen({ onUnlock }: { onUnlock: () => void }) {
       </div>
 
       {/* Unlock hint */}
-      <button
-        onClick={onUnlock}
+      <p
+        // onClick={onUnlock}
         className="absolute bottom-[10cqw] flex w-full flex-col items-center font-pixel text-[3.2cqw] [text-shadow:2px_2px_0_#1b1030]"
       >
         <span className="px-bob">
           <ChevronUp size={28} strokeWidth={3} />
         </span>
-        <span className="px-blink mt-[1cqw]">SWIPE UP OR TAP</span>
-      </button>
+        <span className="px-blink mt-[1cqw]">SWIPE UP FOR UNLOCK</span>
+      </p>
 
       {/* CRT scanlines */}
       <div

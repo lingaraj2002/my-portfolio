@@ -100,6 +100,12 @@ export default function AppContent({ app }: { app: AppDef }) {
                   />
                 ))}
               </div>
+              <span
+                className="block mt-[1.4cqw] mb-[2.4cqw] text-[4.6cqw]"
+                style={{ color: c }}
+              >
+                {s.group}
+              </span>
             </div>
           ))}
         </Card>

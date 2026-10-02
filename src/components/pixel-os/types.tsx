@@ -24,7 +24,7 @@ export interface Portfolio {
     lockNotice: { title: string; text: string };
   };
   apps: AppDef[];
-  skills: { name: string; level: number }[];
+  skills: { name: string; group: string; level: number }[];
   projects: {
     title: string;
     description: string;

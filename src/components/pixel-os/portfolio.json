@@ -6,7 +6,8 @@
     "bio": "Self-taught developer who loves clean UI, retro games and shipping small projects that people actually use.",
     "facts": [
       "3 years of experience",
-      "Open for freelance work",
+      "Learning not studying",
+      "Addicted to games ",
       "Lemonade powered, bug free"
     ],
     "lockNotice": {
@@ -19,13 +20,31 @@
       "period": "Nov 2023 - Now",
       "title": "Full Stack Developer",
       "place": "FIZOTA Pvt Ltd",
-      "text": "Building a vacation booking platform with React, Next.js (SSR), Node.js, MySQL and MongoDB."
+      "text": "Building a vacation booking platform with React, Next.js (SSR), Node.js, FastAPI, MySQL and MongoDB."
     },
     {
       "period": "2026",
       "title": "MSc Computer Science",
       "place": "Alagappa University",
-      "text": "Data structures, algorithms and software engineering."
+      "text": "Pursuing my postgraduate education with a focus on computer science and mathematics."
+    },
+    {
+      "period": "June 2019 - May 2022",
+      "title": "BSc Computer Science",
+      "place": "Sriram Nallamani yadava College of Arts and Science",
+      "text": "Completed my undergraduate education with a focus on computer science and mathematics."
+    },
+    {
+      "period": "June 2017 - Apr 2019",
+      "title": "HSC - Computer Science",
+      "place": "Punitha Arulappar Higher Secondary School",
+      "text": "Completed my higher secondary education with a focus on computer science and mathematics."
+    },
+    {
+      "period": "Apr 2017",
+      "title": "SSLC",
+      "place": "St. Joseph's High School",
+      "text": "Completed my secondary school education with a focus on science and mathematics."
     }
   ],
   "contact": [
@@ -76,54 +95,6 @@
       ]
     },
     {
-      "id": "skills",
-      "label": "Skills",
-      "type": "skills",
-      "color": "#06d6a0",
-      "icon": [
-        "....###.",
-        "...###..",
-        "..###...",
-        ".######.",
-        "..####..",
-        "...###..",
-        "..##....",
-        ".#......"
-      ]
-    },
-    {
-      "id": "projects",
-      "label": "Projects",
-      "type": "projects",
-      "color": "#ffd166",
-      "icon": [
-        "###.....",
-        "########",
-        "#......#",
-        "#......#",
-        "#......#",
-        "#......#",
-        "#......#",
-        "########"
-      ]
-    },
-    {
-      "id": "journey",
-      "label": "Journey",
-      "type": "timeline",
-      "color": "#4cc9f0",
-      "icon": [
-        "#######.",
-        "#######.",
-        "#######.",
-        "#######.",
-        "#.......",
-        "#.......",
-        "#.......",
-        "#......."
-      ]
-    },
-    {
       "id": "contact",
       "label": "Contact",
       "type": "contact",
@@ -154,19 +125,115 @@
         "########",
         "########"
       ]
+    },
+    {
+      "id": "journey",
+      "label": "Journey",
+      "type": "timeline",
+      "color": "#4cc9f0",
+      "icon": [
+        "#######.",
+        "#######.",
+        "#######.",
+        "#######.",
+        "#.......",
+        "#.......",
+        "#.......",
+        "#......."
+      ]
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "type": "skills",
+      "color": "#06d6a0",
+      "icon": [
+        "....###.",
+        "...###..",
+        "..###...",
+        ".######.",
+        "..####..",
+        "...###..",
+        "..##....",
+        ".#......"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "type": "projects",
+      "color": "#ffd166",
+      "icon": [
+        "###.....",
+        "########",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "########"
+      ]
     }
   ],
   "skills": [
-    { "name": "JavaScript", "level": 9 },
-    { "name": "TypeScript", "level": 8 },
-    { "name": "React & Next.js", "level": 8 },
-    { "name": "HTML & CSS", "level": 9 },
-    { "name": "Tailwind CSS", "level": 9 },
-    { "name": "Framer Motion", "level": 7 },
-    { "name": "Node.js & Express", "level": 6 },
-    { "name": "MySQL & MongoDB", "level": 6 },
-    { "name": "Phaser.js", "level": 7 },
-    { "name": "Pixel Art", "level": 8 }
+    {
+      "name": "JavaScript",
+      "group": "Languages",
+      "level": 6
+    },
+    {
+      "name": "TypeScript",
+      "group": "Languages",
+      "level": 5
+    },
+    { "name": "Python", "group": "Languages", "level": 5 },
+    { "name": "Java", "group": "Languages", "level": 5 },
+
+    {
+      "name": "React & Next.js",
+      "group": "Frontend",
+      "level": 7
+    },
+    { "name": "HTML & CSS", "group": "Frontend", "level": 7 },
+    { "name": "Tailwind CSS", "group": "Frontend", "level": 6 },
+    { "name": "Sass", "group": "Frontend", "level": 6 },
+    { "name": "Bootstrap", "group": "Frontend", "level": 6 },
+    { "name": "Framer Motion", "group": "Frontend", "level": 5 },
+    { "name": "Redux", "group": "Frontend", "level": 5 },
+
+    {
+      "name": "Node.js & Express",
+      "group": "Backend & DB",
+      "level": 6
+    },
+    {
+      "name": "MySQL & MongoDB",
+      "group": "Backend & DB",
+      "level": 6
+    },
+    { "name": "FastAPI", "group": "Backend & DB", "level": 4 },
+    { "name": "Socket.io & WebRTC", "group": "Backend & DB", "level": 4 },
+
+    {
+      "name": "Brain.js",
+      "group": "AI & ML",
+      "level": 3
+    },
+
+    { "name": "Phaser.js", "group": "Game Dev", "level": 6 },
+    { "name": "Pixel Art", "group": "Game Dev", "level": 5 },
+    { "name": "Pixi.js", "group": "Game Dev", "level": 5 },
+    { "name": "Three.js", "group": "Game Dev", "level": 4 },
+    { "name": "Cocos Creator", "group": "Game Dev", "level": 4 },
+    { "name": "HTML5 Canvas", "group": "Game Dev", "level": 4 },
+    { "name": "WebGL", "group": "Game Dev", "level": 4 },
+
+    { "name": "Git & GitHub", "group": "Tools", "level": 7 },
+    { "name": "Vite", "group": "Tools", "level": 6 },
+    { "name": "Figma & Photoshop", "group": "Tools", "level": 5 },
+    { "name": "Docker", "group": "Tools", "level": 3 },
+    { "name": "Postman", "group": "Tools", "level": 3 },
+    { "name": "Aseprite", "group": "Tools", "level": 3 }
   ],
   "projects": [
     {

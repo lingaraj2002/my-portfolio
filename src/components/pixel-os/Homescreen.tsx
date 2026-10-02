@@ -7,10 +7,10 @@ import type { AppDef } from "./types";
 
 // Edit these two to match you
 const STATUS = "Open to work";
-const CV_URL = "/cv.pdf"; // put your CV in /public/cv.pdf
+const CV_URL = "/lingaraj_resume.pdf";
 
 /** Pinned to the dock. Everything else goes in the grid. */
-const DOCK: AppDef["type"][] = ["projects", "contact", "lock"];
+const DOCK: AppDef["type"][] = ["about", "contact", "lock"];
 
 const list = {
   show: { transition: { staggerChildren: 0.06, delayChildren: 0.25 } },
@@ -76,7 +76,7 @@ export default function HomeScreen({
   onOpen: (a: AppDef) => void;
   ready: boolean;
 }) {
-  const { profile, apps, skills, projects } = portfolio;
+  const { profile, apps, skills, projects, timeline } = portfolio;
   const grid = apps.filter((a) => !DOCK.includes(a.type));
   const dock = DOCK.map((t) => apps.find((a) => a.type === t)).filter(
     (a): a is AppDef => !!a,
@@ -128,7 +128,7 @@ export default function HomeScreen({
             {contact && (
               <button
                 onClick={() => onOpen(contact)}
-                className="px-btn bg-px-gold px-[3.5cqw] py-[2.2cqw] font-pixel text-[3cqw] text-px-night [--c:#ffd166]"
+                className="w-2/5 px-btn bg-px-gold px-[3.5cqw] py-[2.2cqw] font-pixel text-[3cqw] text-px-night [--c:#ffd166] text-center"
               >
                 Contact
               </button>
@@ -136,7 +136,7 @@ export default function HomeScreen({
             <a
               href={CV_URL}
               download
-              className="px-btn px-[3.5cqw] py-[2.2cqw] font-pixel text-[3cqw]"
+              className="w-3/5 px-btn px-[3.5cqw] py-[2.2cqw] font-pixel text-[3cqw] text-center"
             >
               Download CV
             </a>
@@ -151,7 +151,20 @@ export default function HomeScreen({
           animate={state}
         >
           {grid.map((a) => (
-            <AppButton key={a.id} app={a} onOpen={onOpen} />
+            <AppButton
+              key={a.id}
+              app={a}
+              onOpen={onOpen}
+              badge={
+                a.type === "timeline"
+                  ? timeline.length
+                  : a.type === "skills"
+                    ? skills.length
+                    : a.type === "projects"
+                      ? projects.length
+                      : undefined
+              }
+            />
           ))}
         </motion.div>
 
@@ -198,13 +211,7 @@ export default function HomeScreen({
         animate={state}
       >
         {dock.map((a) => (
-          <AppButton
-            key={a.id}
-            app={a}
-            onOpen={onOpen}
-            size={15}
-            badge={a.type === "projects" ? projects.length : undefined}
-          />
+          <AppButton key={a.id} app={a} onOpen={onOpen} size={15} />
         ))}
       </motion.div>
     </section>
