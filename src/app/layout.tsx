@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Lingaraj Padalingam | Portfolio",
-  description: "Creative Developer | Portfolio",
+  description: "Designer & Developer | Portfolio",
   icons: { icon: "/icon.svg" },
 };
 

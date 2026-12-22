@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Lingaraj",
-    "role": "Creative Developer",
+    "role": "Designer & Developer",
     "tagline": "I build tiny, fast, friendly web & game things.",
     "bio": "Self-taught developer who loves clean UI, retro games and shipping small projects that people actually use.",
     "facts": [
@@ -236,6 +236,12 @@
     { "name": "Aseprite", "group": "Tools", "level": 3 }
   ],
   "projects": [
+    {
+      "title": "Flipzy",
+      "description": "One Sunday, my friends and I were about to start a volleyball match when we realised nobody had a coin. We had phones, so I built Flipzy: a one-tap 3D coin toss with a space-themed scene, smooth animation and sound feedback.",
+      "tags": ["JavaScript", "Three.js", "GSAP", "WebGL"],
+      "links": []
+    },
     {
       "title": "Delicious",
       "description": "Restaurant website with menu, reservations and online ordering UI.",
